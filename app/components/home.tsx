@@ -67,6 +67,12 @@ const ProposalPage = () => {
     { url: "phone.jpeg", caption: "You make me smile 🌹" },
     { url: "/goa.jpeg",caption:"happy smile"},
     { url: "/together.jpeg",caption:"happy together with u nju"},
+    { url: "/cat.png",caption:"innocent smile.."},
+    { url: "/goa2.jpg",caption:"cutieeee"},
+    { url: "/hugs.jpg",caption:"mine..."},
+    { url: "sun.jpg",caption:"beauty......."},
+    { url: "/knee.png",caption:"flowers for my queen"},
+    
   ];
 
   // Start music when slideshow begins (with fade-in)
@@ -353,8 +359,8 @@ const ProposalPage = () => {
       {/* Slideshow Stage */}
       {stage === 'slideshow' && (
         <div className="absolute inset-0 flex items-center justify-center">
-          <div className="relative w-full max-w-3xl mx-auto px-8">
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20">
+          <div className="relative w-full max-w-3xl mx-auto px-8 ">
+            <div className="relative aspect-[4/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20">
               {memories.map((memory, index) => (
                 <div
                   key={index}
